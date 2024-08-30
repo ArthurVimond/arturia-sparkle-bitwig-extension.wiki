@@ -1,3 +1,5 @@
+# Arturia SparkLE Bitwig extension Documentation
+
 ![Arturia SparkLE](https://github.com/user-attachments/assets/bd4370af-c41a-4d45-b0a9-3d58c07124f2)
 
 ## Installation
