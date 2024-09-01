@@ -57,10 +57,29 @@ TODO
 
 TODO
 
+### Tune
+
+TODO
+
 ### Mute & Solo
 
 TODO
 
 ### Instrument parameters
 
-TODO
+Instead of limiting the instrument parameters to the 3 like in the original Spark VST, this extension allows you to select between 3 banks of 3 parameters each, using the buttons from the X/Y Pads: Filter, Send 1/2 and Pan Level.
+
+- Filter:
+  * Param 1: selects the Filter device's type, either a low-pass filter when turned in anti-clockwise, or a high-pass filter when turned clockwise. Every time you turn the knob with also reset the cutoff frequency and the resonance to their default value.
+  * Param 2: controls the Filter device's resonance
+  * Param 3: controls the Filter device's cutoff frequency
+
+- Send 1/2:
+  * Param 1: controls the Send 1 amount
+  * Param 2: controls the Send 2 amount
+  * Param 3: controls the Send 3 amount
+
+- Pan Level:
+  * Param 1: controls the panorama
+  * Param 2: controls the volume
+  * Param 3: controls the decay. Even if the default inserted device is the Sampler for newly created Drum machines kits, this parameter will also change the decay for the following devices (for existing kits): E-Kick, E-Snare, E-Clap, E-Hat.
