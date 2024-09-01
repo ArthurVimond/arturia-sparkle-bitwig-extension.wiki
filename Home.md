@@ -41,19 +41,19 @@ If you would prefer to keep the original behavior (same as the Spark software), 
 
 ### Browser
 
-TODO
+The browser section is composed of the big rotative and push encoder as well as the Project, Kit and Instrument buttons below. Each one has a different purpose, based on your setup.
 
 #### Project Selection
 
-TODO
+Pressing this button will only have effect if the root instrument on the track is an Instrument Selector. In fact, in the context of a live set, you will probably need to switch between multiple drum kits (corresponding to a different songs). This button allows you to enter in the Instrument Selector active chain selection. While in this mode, you will notice the Proj. button keeps lighting in blue. Move the big browser knob to select the drum kit you want among the Instrument Selector list. Pressing the Proj. button again will leave the chain selection mode.
 
 #### Kit Selection
 
-TODO
+Pressing this button will both work if the root instrument on the track is a Drum Machine or if you embedded the nested Drum Machine in an Instrument Selector device. It will pop the browser to change the currently selected drum kit. Browse the kit you want by moving the big browser knob then load it by pushing the big browser knob.
 
 #### Instrument Selection
 
-TODO
+Pressing this button will both work if the root instrument on the track is a Drum Machine or if you embedded the nested Drum Machine in an Instrument Selector device. It will pop the browser to change the currently select drum pad. Browse the sound you want by moving the big browser knob then load it by pushing the big browser knob. If there was no instrument loaded on the drum pad, a new Sampler device will be inserted, with some default parameter values applied to it, like the Sustain down to the minimum, useful for the Decay to have an effect when tweaked by the instrument parameter knob (see the **Instrument Parameters** section below). You will also notice that a Filter device is inserted as well (if not already present), which is used by the Filter bank of the Instrument Parameters.
 
 ### Clip selection
 
@@ -73,7 +73,7 @@ TODO
 
 TODO
 
-### Instrument parameters
+### Instrument Parameters
 
 Instead of limiting the instrument parameters to only 3 (like in the original Spark VST), this extension allows you to switch between 3 banks of 3 parameters each, using the buttons on the right of the X/Y Pad, in the Instrument column: Filter, Send 1/2 and Pan Level. Each parameter is applied on the currently selected pad, so they act independently for all the 16 possible Drum Machine pads.
 
