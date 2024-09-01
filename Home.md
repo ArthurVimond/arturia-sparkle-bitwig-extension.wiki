@@ -23,13 +23,25 @@ Fill free to check the [Issues](https://github.com/ArthurVimond/arturia-sparkle-
 
 ### Overview
 
-This SparkLE extension has been thought as a direct integration of the Bitwig's Drum Machine device. It's main purpose is to provide a complete integration both at the production level and for live sets. In that sense, you can group as many Drum Machine devices as you want in an Intrument Selector device, and select which one you want to use directly from the SparkLE MIDI controller. More on that layer.
+This SparkLE extension has been thought as a direct integration of the Bitwig's Drum Machine device, and is not using the Spark VST at all. It's main purpose is to provide a complete integration both at the production level and for live sets. As an example, you can work with a single Drum Machine device on a track but also group as many Drum Machine devices as you want in an Instrument Selector device, and select which one you want to use directly from the SparkLE MIDI controller. More on that later.
 
 ### Drum pads
 
-TODO
+Like on the original Spark software, the 8 drum pads are used to trigger drum sounds. It's divided into 2 banks where the 1-8 / 9-16 button (on the right of the Select button) is used to switch to the second bank, to have 16 playable drum pads in total.
+
+To select a specific drum pad, first keep the Select button pressed before pressing a drum pad. You will notice the small led below the pad turning on when the corresponding pad is selected.
+
+### Mute & Solo
+
+Pressing the Mute button will switch the the mute mode where each pressed drum pad will be muted independently from each other. As the opposite of the original Spark software, leaving the Mute mode by pressing the Mute button again will not clear the muted pads. They will be muted as long as you unmute them by pressing the corresponding pad again. If you want to clear the muted pads all at once, first press the Select button before pressing the Mute button.
+
+This works the same for the Solo mode.
+
+If you would prefer to keep the original behavior (same as the Spark software), fill free to request it in the Issue section, so I can later add an option to select between those two behaviors in the extension Settings.
 
 ### Browser
+
+TODO
 
 #### Project Selection
 
@@ -61,13 +73,9 @@ TODO
 
 TODO
 
-### Mute & Solo
-
-TODO
-
 ### Instrument parameters
 
-Instead of limiting the instrument parameters to the 3 like in the original Spark VST, this extension allows you to select between 3 banks of 3 parameters each, using the buttons from the X/Y Pads: Filter, Send 1/2 and Pan Level.
+Instead of limiting the instrument parameters to only 3 (like in the original Spark VST), this extension allows you to switch between 3 banks of 3 parameters each, using the buttons on the right of the X/Y Pad, in the Instrument column: Filter, Send 1/2 and Pan Level. Each parameter is applied on the currently selected pad, so they act independently for all the 16 possible Drum Machine pads.
 
 - Filter:
   * Param 1: selects the Filter device's type, either a low-pass filter when turned in anti-clockwise, or a high-pass filter when turned clockwise. Every time you turn the knob with also reset the cutoff frequency and the resonance to their default value.
