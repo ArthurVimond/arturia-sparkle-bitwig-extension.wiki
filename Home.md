@@ -21,4 +21,46 @@ Fill free to check the [Issues](https://github.com/ArthurVimond/arturia-sparkle-
 
 ## Manual
 
+### Overview
+
+This SparkLE extension has been thought as a direct integration of the Bitwig's Drum Machine device. It's main purpose is to provide a complete integration both at the production level and for live sets. In that sense, you can group as many Drum Machine devices as you want in an Intrument Selector device, and select which one you want to use directly from the SparkLE MIDI controller. More on that layer.
+
+### Drum pads
+
+TODO
+
+### Browser
+
+#### Project Selection
+
+TODO
+
+#### Kit Selection
+
+TODO
+
+#### Instrument Selection
+
+TODO
+
+### Clip selection
+
+#### Bank
+
+TODO
+
+#### Pattern
+
+TODO
+
+### Sequencer
+
+TODO
+
+### Mute & Solo
+
+TODO
+
+### Instrument parameters
+
 TODO
