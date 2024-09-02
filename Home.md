@@ -51,11 +51,13 @@ Pressing this button will only have effect if the root instrument on the track i
 
 #### Kit Selection
 
-Pressing this button will both work if the root instrument on the track is a Drum Machine or if you embedded the nested Drum Machine in an Instrument Selector device. It will pop the browser to change the currently selected drum kit. Browse the kit you want by moving the big browser knob then load it by pushing the big browser knob.
+Pressing this button will both work if the root instrument on the track is a Drum Machine or if you embedded the nested Drum Machine in an Instrument Selector device. It will open the popup browser to change the currently selected drum kit. Browse the kit you want by moving the big browser knob then load it by pushing the big browser knob. Pressing the **Kit** button while the popup browser is open will close it without changing the drum kit.
 
 #### Instrument Selection
 
-Pressing this button will both work if the root instrument on the track is a Drum Machine or if you embedded the nested Drum Machine in an Instrument Selector device. It will pop the browser to change the currently select drum pad. Browse the sound you want by moving the big browser knob then load it by pushing the big browser knob. If there was no instrument loaded on the drum pad, a new Sampler device will be inserted, with some default parameter values applied to it, like the Sustain down to the minimum, useful for the Decay to have an effect when tweaked by the corresponding instrument parameter knob (see the **Instrument Parameters** section below). You will also notice that a Filter device is inserted as well (if not already present), which is used by the Filter bank of the Instrument Parameters knobs.
+Pressing this button will both work if the root instrument on the track is a Drum Machine or if you embedded the nested Drum Machine in an Instrument Selector device. It will open the popup browser to change the currently select drum pad. Browse the sound you want by moving the big browser knob then load it by pushing the big browser knob.
+If there was no instrument loaded on the drum pad, a new Sampler device will be inserted, with some default parameter values applied to it, like the Sustain down to the minimum, useful for the Decay to have an effect when tweaked by the corresponding instrument parameter knob (see the **Instrument Parameters** section below). You will also notice that a Filter device is inserted as well (if not already present), which is used by the Filter bank of the Instrument Parameters knobs.
+Pressing the **Instrument** button while the popup browser is open will close it without changing the instrument on the drum pad.
 
 ### Clip selection
 
@@ -77,7 +79,7 @@ When you select another drum pad (by pressing Select and the corresponding drum 
 
 ### Tune
 
-Pressing the **Tune** button will switch to the Tune mode. In this mode, the steps pads are used to apply a transposition by semitone for the currently selected drum pad. It's directly bound to the Sampler device's Speed parameter, where the step 9 corresponds to the speed 100%. Pressing the steps on the left will apply a lower speed, pressing the steps on the right will apply a higher speed, calculated to act as semitone transposition. For now, the steps are not lighting up to reflect the currently applied transposition, but if you think it's really important to you, fill free to open a new Issue.
+Pressing the **Tune** button will switch to the Tune mode. In this mode, the steps pads are used to apply a transposition by semitone for the currently selected drum pad. It's directly bound to the Sampler device's Speed parameter, where the step 9 corresponds to the speed 100%. Pressing the steps on the left will apply a lower speed, pressing the steps on the right will apply a higher speed, calculated to act as semitone transposition. For now, the steps are not lighting up to reflect the currently applied transposition, but if you think it's really important to you, fill free to open a new issue.
 
 ### Instrument Parameters
 
