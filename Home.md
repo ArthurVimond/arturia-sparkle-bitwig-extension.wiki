@@ -11,10 +11,11 @@ TODO
  * Windows: %USERPROFILE%\Documents\Bitwig Studio\Extensions
  * Mac: ~/Documents/Bitwig Studio/Extensions
  * Linux: ~/Bitwig Studio/Extensions
-Since Bitwig Studio 4.3 you can simply drag and drop the file on it's main window and the file will be automatically copied in the correct folder!
+
+NB: Since Bitwig Studio 4.3 you can simply drag and drop the file on it's main window and the file will be automatically copied in the correct folder!
 
 4. Start Bitwig Studio and open the Dashboard. Select Settings and Controllers.
-5. Click on **Add controller**, select **Arturia**, then the **SparkLE** and click on **Add**.
+5. Click on **Add controller**, select **Arturia**, then **SparkLE** and click on **Add**.
 
 ## Feedback and Bug Reports
 Fill free to check the [Issues](https://github.com/ArthurVimond/arturia-sparkle-bitwig-extension/issues) and open a new one to report bugs or if you have suggestions to improve it.
