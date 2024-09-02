@@ -23,9 +23,9 @@ Fill free to check the [Issues](https://github.com/ArthurVimond/arturia-sparkle-
 
 ### Overview
 
-This SparkLE extension has been thought as a direct integration of the Bitwig's Drum Machine device, and is not using the Spark VST at all. It's main purpose is to provide a complete integration both at the production level and for live sets. As an example, you can work with a single Drum Machine device on a track but also group as many Drum Machine devices as you want in an Instrument Selector device, and select which one you want to use directly from the SparkLE MIDI controller. More on that later.
+This SparkLE extension has been thought as a direct integration of the Bitwig's Drum Machine device, and is not using the Spark software at all. It's main purpose is to provide a complete integration both at the production stage and for live set performances. As an example, you can work with a single Drum Machine device at the root off a track but also group as many Drum Machine devices as you want in an Instrument Selector device, and select which one you want to use directly from the SparkLE MIDI controller (more on that later).
 
-NB: This extension works in the Spark Mode (not the MIDI mode) which is the default mode when the device is turned on. Ensure that the Spark Mode led on the top right is turned on.
+NB: This extension works in **Spark Mode** (not MIDI mode) which is the default mode when the device is turned on. Ensure that the Spark Mode led on the top right is turned on.
 
 ### Drum pads
 
