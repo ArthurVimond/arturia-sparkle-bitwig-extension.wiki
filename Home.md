@@ -96,3 +96,18 @@ Instead of limiting the instrument parameters to only 3 (like in the original Sp
   * Param 1: controls the panorama
   * Param 2: controls the volume
   * Param 3: controls the decay. Even if the default inserted device is the Sampler for newly created Drum machines kits, this parameter will also change the decay for the following devices (for existing kits): E-Kick, E-Snare, E-Clap, E-Hat.
+
+### Missing / Unused controls
+
+The following controls are not implemented yet:
+* X/Y Pad
+* Global Filter, Slicer and Roller buttons
+* Copy and Erase buttons
+* Loop section (On button, Divide and Move knobs)
+
+Some of these controls are planned for future versions, some controls are not defined yet.
+Fill free to open a new issue to give your suggestions.
+Overall feedback is really appreciated.
+
+Thank you for your time.
+Have fun!
