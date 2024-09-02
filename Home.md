@@ -4,7 +4,6 @@
 
 ## Installation
 
-TODO
 1. Download the latest release [here](https://bitwig.arthurvimond.fr/extensions/arturia/sparkle/Arturia-SparkLE-0.1.0.zip)
 2. Extract the ZIP file. It contains a file named **Arturia-SparkLE.bwextension**
 3. Copy that file in the following location depending on your OS:
@@ -46,7 +45,7 @@ The browser section is composed of the big rotative and push encoder as well as 
 
 #### Project Selection
 
-Pressing this button will only have effect if the root instrument on the track is an Instrument Selector. In fact, in the context of a live set, you will probably need to switch between multiple drum kits (corresponding to a different songs). This button allows you to enter in the Instrument Selector active chain selection. While in this mode, you will notice the Proj. button keeps lighting in blue. Move the big browser knob to select the drum kit you want among the Instrument Selector list. Pressing the Proj. button again will leave the chain selection mode.
+Pressing this button will only have effect if the root instrument on the track is an Instrument Selector. In fact, in the context of a live set, you will probably need to switch between multiple drum kits (corresponding to a different songs). This button allows you to enter in the Instrument Selector active chain selection. While in this mode, you will notice the **Proj.** button keeps lighting in blue. Move the big browser knob to select the drum kit you want among the Instrument Selector list. Pressing the **Proj.** button again will leave the chain selection mode.
 
 #### Kit Selection
 
@@ -80,7 +79,7 @@ Pressing the **Tune** button will switch to the Tune mode. In this mode, the ste
 
 ### Instrument Parameters
 
-Instead of limiting the instrument parameters to only 3 (like in the original Spark VST), this extension allows you to switch between 3 banks of 3 parameters each, using the buttons on the right of the X/Y Pad, in the Instrument column: Filter, Send 1/2 and Pan Level. Each parameter is applied on the currently selected pad, so they act independently for all the 16 possible Drum Machine pads.
+Instead of limiting the instrument parameters to only 3 (like in the original Spark software), this extension allows you to switch between 3 banks of 3 parameters each, using the buttons on the right of the X/Y Pad, in the **Instrument** column: **Filter**, **Send 1/2** and **Pan Level**. Each parameter is applied on the currently selected pad, so they act independently for all the 16 possible Drum Machine pads.
 
 - Filter:
   * Param 1: selects the Filter device's type, either a low-pass filter when turned in anti-clockwise, or a high-pass filter when turned clockwise. Every time you turn the knob with also reset the cutoff frequency and the resonance to their default value.
@@ -97,16 +96,29 @@ Instead of limiting the instrument parameters to only 3 (like in the original Sp
   * Param 2: controls the volume
   * Param 3: controls the decay. Even if the default inserted device is the Sampler for newly created Drum machines kits, this parameter will also change the decay for the following devices (for existing kits): E-Kick, E-Snare, E-Clap, E-Hat.
 
+### Transport
+
+On the top left of the SparkLE controller, the **Rec** button will enable the Overdub in the launcher clip. The **Stop** button will stop the global project playing. The **Play/Pause** button will also play and pause the global project playing.
+
+The **Tempo** knob will change the global project tempo.
+Keeping pressing the Select button before turning the **Tempo** knob will change the Groove's shuffle amount.
+
+The **Volume** knob will change the currently selected track's volume.
+
+As a reminder, you can pin the selected track to "lock" the SparkLE controller on a specific track, even if you selected another track. This is done by clicking the pin button in the SparkLE extension settings popup on the top right in Bitwig.
+
 ### Missing / Unused controls
 
 The following controls are not implemented yet:
 * X/Y Pad
-* Global Filter, Slicer and Roller buttons
-* Copy and Erase buttons
-* Loop section (On button, Divide and Move knobs)
+* Global **Filter**, **Slicer** and **Roller** buttons
+* **Copy** and **Erase** buttons
+* Loop section (**On** button, **Divide** and **Move** knobs)
+* **Quantize On/Off** (on the top left when **Select** is pressed)
 
-Some of these controls are planned for future versions, some controls are not defined yet.
+Some of these controls implementation are planned for future versions, some controls usage are not defined yet.
 Fill free to open a new issue to give your suggestions.
+
 Overall feedback is really appreciated.
 
 Thank you for your time.
