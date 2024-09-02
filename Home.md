@@ -78,8 +78,6 @@ When you select another drum pad (by pressing Select and the corresponding drum 
 
 Pressing the **Tune** button will switch to the Tune mode. In this mode, the steps pads are used to apply a transposition by semitone for the currently selected drum pad. It's directly bound to the Sampler device's Speed parameter, where the step 9 corresponds to the speed 100%. Pressing the steps on the left will apply a lower speed, pressing the steps on the right will apply a higher speed, calculated to act as semitone transposition. For now, the steps are not lighting up to reflect the currently applied transposition, but if you think it's really important to you, fill free to open a new Issue.
 
-TODO
-
 ### Instrument Parameters
 
 Instead of limiting the instrument parameters to only 3 (like in the original Spark VST), this extension allows you to switch between 3 banks of 3 parameters each, using the buttons on the right of the X/Y Pad, in the Instrument column: Filter, Send 1/2 and Pan Level. Each parameter is applied on the currently selected pad, so they act independently for all the 16 possible Drum Machine pads.
