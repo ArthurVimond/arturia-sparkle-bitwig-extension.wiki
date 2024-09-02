@@ -25,6 +25,8 @@ Fill free to check the [Issues](https://github.com/ArthurVimond/arturia-sparkle-
 
 This SparkLE extension has been thought as a direct integration of the Bitwig's Drum Machine device, and is not using the Spark VST at all. It's main purpose is to provide a complete integration both at the production level and for live sets. As an example, you can work with a single Drum Machine device on a track but also group as many Drum Machine devices as you want in an Instrument Selector device, and select which one you want to use directly from the SparkLE MIDI controller. More on that later.
 
+NB: This extension works in the Spark Mode (not the MIDI mode) which is the default mode when the device is turned on. Ensure that the Spark Mode led on the top right is turned on.
+
 ### Drum pads
 
 Like on the original Spark software, the 8 drum pads are used to trigger drum sounds. It's divided into 2 banks where the 1-8 / 9-16 button (on the right of the Select button) is used to switch to the second bank, to have 16 playable drum pads in total.
