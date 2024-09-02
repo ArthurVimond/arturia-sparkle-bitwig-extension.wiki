@@ -107,6 +107,9 @@ The **Volume** knob will change the currently selected track's volume.
 
 As a reminder, you can pin the selected track to "lock" the SparkLE controller on a specific track, even if you selected another track. This is done by clicking the pin button in the SparkLE extension settings popup on the top right in Bitwig.
 
+You can toggle the **Metronome** on and off by pressing the step pad 14 while the **Select** button is pressed.
+You can toggle the **Velocity** on and off by pressing the step pad 16 while the **Select** button is pressed. When the velocity is turned off, pressing the Drum pads will always have a fixed velocity of 100. It will not change the notes velocity inside the MIDI clip.
+
 ### Missing / Unused controls
 
 The following controls are not implemented yet:
@@ -115,8 +118,9 @@ The following controls are not implemented yet:
 * **Copy** and **Erase** buttons
 * Loop section (**On** button, **Divide** and **Move** knobs)
 * **Quantize On/Off** (on the top left when **Select** is pressed)
+* **Save**, **Redo** and **Undo** (on the steps pad 9, 10 and 11)
 
-Some of these controls implementation are planned for future versions, some controls usage are not defined yet.
+Some of these controls implementations are planned for future versions, some other controls usage are not defined yet.
 Fill free to open a new issue to give your suggestions.
 
 Overall feedback is really appreciated.
