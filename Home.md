@@ -54,23 +54,29 @@ Pressing this button will both work if the root instrument on the track is a Dru
 
 #### Instrument Selection
 
-Pressing this button will both work if the root instrument on the track is a Drum Machine or if you embedded the nested Drum Machine in an Instrument Selector device. It will pop the browser to change the currently select drum pad. Browse the sound you want by moving the big browser knob then load it by pushing the big browser knob. If there was no instrument loaded on the drum pad, a new Sampler device will be inserted, with some default parameter values applied to it, like the Sustain down to the minimum, useful for the Decay to have an effect when tweaked by the instrument parameter knob (see the **Instrument Parameters** section below). You will also notice that a Filter device is inserted as well (if not already present), which is used by the Filter bank of the Instrument Parameters.
+Pressing this button will both work if the root instrument on the track is a Drum Machine or if you embedded the nested Drum Machine in an Instrument Selector device. It will pop the browser to change the currently select drum pad. Browse the sound you want by moving the big browser knob then load it by pushing the big browser knob. If there was no instrument loaded on the drum pad, a new Sampler device will be inserted, with some default parameter values applied to it, like the Sustain down to the minimum, useful for the Decay to have an effect when tweaked by the corresponding instrument parameter knob (see the **Instrument Parameters** section below). You will also notice that a Filter device is inserted as well (if not already present), which is used by the Filter bank of the Instrument Parameters knobs.
 
 ### Clip selection
 
-#### Bank
-
-TODO
-
 #### Pattern
 
-TODO
+When you are in the Pattern mode on the SparkLE controller, the MIDI clips in Bitwig are bounds to the 16 steps pads. Pressing a step pad will launch the corresponding MIDI clip in Bitwig. If no clip is present at the pressed step pad, it will first create a new empty clip with a default length of 1 bar. If you just want to select a MIDI clip without launching it, first press the **Select** button before pressing the corresponding step pad. By keeping the **Select** button pressed, the selected clip is highlighted in blue. When you release the Select button, that's the playing clip which is highlighted in blue.
+
+#### Bank
+
+If your Bitwig project contains more than 16 MIDI clips on the Drum machine track (especially for a live set project), the **Bank** button is used to select another clip bank. Finally, the combination of both the **Bank** and **Pattern** buttons offers you 16 x 16 possible MIDI clips selection.
 
 ### Sequencer
 
-TODO
+Pressing the **Seq.** button will switch to the Sequencer mode. The Sequencer mode shows the active steps of the currently selected drum pad, for the current playing MIDI clip. Pressing one of the 16th steps pads will enable of disable the corresponding 1/16 step on the MIDI clip in Bitwig.
+
+To change the clip length, keep pressing the Select button and press the left or right arrow buttons of the **Pattern Length** section. The corresponding leds above will turn on accordingly. When the **Select** button is not pressed, pressing those left and right arrow buttons will move the current clip sequencer selection, allowing you to toggle the next steps pads. In total, you can edit a MIDI clip with a length of 64 steps (4 bars).
+
+When you select another drum pad (by pressing Select and the corresponding drum pad), the steps leds will update accordingly to show you which step is currently active for this selected drum pad.
 
 ### Tune
+
+Pressing the **Tune** button will switch to the Tune mode. In this mode, the steps pads are used to apply a transposition by semitone for the currently selected drum pad. It's directly bound to the Sampler device's Speed parameter, where the step 9 corresponds to the speed 100%. Pressing the steps on the left will apply a lower speed, pressing the steps on the right will apply a higher speed, calculated to act as semitone transposition. For now, the steps are not lighting up to reflect the currently applied transposition, but if you think it's really important to you, fill free to open a new Issue.
 
 TODO
 
